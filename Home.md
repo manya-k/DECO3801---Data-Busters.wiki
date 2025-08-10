@@ -6,4 +6,4 @@ after cloning the repository
 
 1. ```cd frontend```
 2. ```npm install```
-3. ```npm run dev`` -- to actually run the game
+3. ```npm run dev``` -- to actually run the game
