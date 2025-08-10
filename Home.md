@@ -1,1 +1,25 @@
-Welcome to the DECO3801---Data-Busters wiki!
+# 30B: Navigating the Future of Memory
+
+An **offline, multiplayer, interactive story game** exploring the boundaries of **memory**, **technology**, and **ethics** through immersive storytelling.  
+
+Built for education and speculative exploration, the game blends **neuroscience research**, **ethical dilemmas**, and **year-by-year branching narratives** to imagine how memory technologies could shape our future.
+
+## Core Vision
+- **Offline-first** — Play without internet; all AI and assets run locally.
+- **Dynamic, branching storytelling** — Events evolve year-by-year, driven by local AI + curated knowledge.
+- **Multi-user immersion** — Interactive art, evolving audio, and collaborative decision-making.
+- **Goal:** Make choices that shape the technological, psychological, and societal future  
+- **Challenge:** Balance innovation, ethics, and survival in a changing world  
+
+---
+
+## Wiki Pages
+- [Future of Memory](/manya-k/DECO3801---Data-Busters/wiki/Future-Of-Memory) – The narrative setting, timelines, and speculative tech background.
+- [References](/manya-k/DECO3801---Data-Busters/wiki/References) – Curated neuroscience and ethics research grounding the story.
+- [Tech Stack](/manya-k/DECO3801---Data-Busters/wiki/Tech-Stack) – Full breakdown of the tools, frameworks, and AI powering the experience.
+
+---
+
+## Project Status
+- **Current Phase:** Prototype development  
+- **Next Milestone:** Playable MVP with core narrative loop & multiplayer support  
