@@ -50,9 +50,7 @@ We designed the tech stack with three key priorities:
 **Purpose:** Ensures no internet is needed for gameplay; all assets and AI models stay local.  
 
 **Justification:**
-- `next export` for static site generation  
-- Local server with `http-server` or built-in Node hosting  
-- Player devices connect over **local network** for multiplayer sessions  
+- Local server with `http-server` or built-in Node hosting / Ollama Host server port
 
 ---
 
