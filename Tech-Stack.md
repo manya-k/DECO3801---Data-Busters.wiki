@@ -78,7 +78,7 @@ _`I think we can use Vite instead of Next.js, since the project don't rely on th
 
 ---
 
-## ⚖ Justification: Why This Stack Over Others?
+## Justification: Why This Stack Over Others?
 
 | **Alternative**                     | **Justification** |
 |--------------------------------------|-------------------|
