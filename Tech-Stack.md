@@ -24,7 +24,7 @@ We designed the tech stack with three key priorities:
 
 ---
 
-### 2. Retrieval-Augmented Generation (RAG) — Open WebUI
+### 2. Retrieval - Augmented Generation (RAG) — Open WebUI
 **Purpose:** Grounds narrative events in **real-world neuroscience & ethics research**, not just pure fiction.  
 
 **Justification:**
@@ -52,6 +52,7 @@ _`I think we can use Vite instead of Next.js, since the project don't rely on th
 - **CSS**: Tailored styling for tone shifts as the narrative evolves  
 - **Tailwind CSS**: Utility-first styling +  Lightweight offline bundle
 - **Zustand**: Minimal global state for React + Re-render only where needed; simple API
+
 ---
 
 ### 4. Local Hosting
@@ -59,6 +60,17 @@ _`I think we can use Vite instead of Next.js, since the project don't rely on th
 
 **Justification:**
 - Local server with `http-server` or built-in Node hosting / Ollama Host server port
+
+---
+
+### 5. Multiplayer - Socket.io
+**Purpose:** Enable real-time multiplayer interactions and state synchronization for turn-based memory gameplay.
+
+**Justification:**
+- Provides low-latency, bidirectional communication between server and clients
+- Supports rooms, making it easy to isolate each multiplayer game session
+- Built-in reconnection handling to maintain player state after disconnections
+- Scales from local testing to production without major architecture changes
 
 ---
 
