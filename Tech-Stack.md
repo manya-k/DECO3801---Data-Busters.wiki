@@ -35,7 +35,7 @@ We designed the tech stack with three key priorities:
 - Easily connects to Ollama for hybrid local inference
 - Supports **structured document ingestion** (our curated knowledge base)
 - Allows future UI expansion for interactive research exploration
-- Node.js Verify/normalize output to fixed JSON
+- Node.js Verify/normalize output to fixed JSON schema
 
 ---
 
