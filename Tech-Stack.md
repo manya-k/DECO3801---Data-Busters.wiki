@@ -87,6 +87,6 @@ _`I think we can use Vite instead of Next.js, since the project don't rely on th
 | **Non-RAG storytelling**             | Would result in purely fictional content with less educational grounding |
 | **Proprietary multiplayer backends** | Licensing, server costs, internet dependency |
 
-## Implementation Flow Chart
+## MVP Implementation Flow Chart
 <img width="2833" height="1411" alt="image" src="https://github.com/user-attachments/assets/26e68f7c-3f3b-444b-bb04-09dd43c283da" />
 
