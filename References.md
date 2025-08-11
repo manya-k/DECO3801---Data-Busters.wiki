@@ -17,16 +17,17 @@
 [14]    Yang, J. (2025). Ethical Issues in Memory Modification Technology: A Scoping Review. Journal of Bioethical Inquiry, 22(2), 359–380. https://doi.org/10.1007/s11673-024-10371-x  
 [15]    González-Márquez, C. (2023). Neuromodulation and memory: Exploring ethical ramifications in memory modification treatment via implantable neurotechnologies. Frontiers in Psychology, 14. https://doi.org/10.3389/fpsyg.2023.1282634  
 [16]    team, N. editorial. (2024, September 30). Brain Erasers: The Science Behind Memory Suppression and Cognitive Reset. NeuroLaunch.Com. https://neurolaunch.com/brain-erasers/  
+[17]	J. Yang, "Ethical Issues in Memory Modification Technology: A Scoping Review," Journal of Bioethical Inquiry, vol. 22, no. 2, pp. 359-380, 2025/06/01, doi: 10.1007/s11673-024-10371-x.
+[18]	C. González-Márquez. "Neuromodulation and memory: exploring ethical ramifications in memory modification treatment via implantable neurotechnologies." frontiers. Accessed: Aug. 10, 2025, [Online]. Available: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1282634/full
+[19]	O. C. van Stuijvenberg, M. L. D. Broekman, S. E. C. Wolff, A. L. Bredenoord, and K. R. Jongsma, "Developer perspectives on the ethics of AI-driven neural implants: a qualitative study," Scientific Reports, vol. 14, no. 1, pp. 7880, 2024/04/03, doi: 10.1038/s41598-024-58535-4.
+[20]	S. Gensburger and F. Clavert, "Is Artificial Intelligence the Future of Collective Memory?," Memory Studies Review, vol. 1, no. 2, pp. 195-208, 10 Dec. 2024, doi: https://doi.org/10.1163/29498902-202400019.
+[21]	M. Ienca and R. Andorno, "Towards new human rights in the age of neuroscience and neurotechnology," Life Sciences, Society and Policy, vol. 13, no. 1, pp. 5, 2017/04/26, doi: 10.1186/s40504-017-0050-1.
+[22]	F. Fabbrini and E. Celeste, "The Right to Be Forgotten in the Digital Age: The Challenges of Data Protection Beyond Borders," German Law Journal, vol. 21, no. S1, pp. 55-65, doi: 10.1017/glj.2020.14.
 
 
-
-
-
-
-
-
-
-
-# Technology Research
 
 # Use of AI
+| Date       | Purpose                 | Prompt Given                         | AI Response              |
+|------------|-------------------------|--------------------------------------|--------------------------|
+| | | | |
+
