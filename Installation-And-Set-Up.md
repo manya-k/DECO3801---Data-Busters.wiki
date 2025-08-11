@@ -79,7 +79,6 @@ memory-of-the-future/
 └── README.md           # Project overview
 ```
 
----
 
 ## **7. Troubleshooting**
 
@@ -89,7 +88,6 @@ memory-of-the-future/
 | `ModuleNotFoundError` in Python | Install missing package: `pip install <package>`                 |
 | Port already in use             | Change port in `vite.config.js` (frontend) or `app.py` (backend) |
 
----
 
 ## **8. Stopping the Application**
 
