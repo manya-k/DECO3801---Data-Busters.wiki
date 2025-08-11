@@ -27,7 +27,7 @@ We designed the tech stack with three key priorities:
 
 ---
 
-### 2. Retrieval - Augmented Generation (RAG) — Open WebUI
+### 2. Retrieval - Augmented Generation (RAG) — Open WebUI + Node.js
 **Purpose:** Grounds narrative events in **real-world neuroscience & ethics research**, not just pure fiction.  
 
 **Justification:**
@@ -35,6 +35,7 @@ We designed the tech stack with three key priorities:
 - Easily connects to Ollama for hybrid local inference
 - Supports **structured document ingestion** (our curated knowledge base)
 - Allows future UI expansion for interactive research exploration
+- Node.js Verify/normalize output to fixed JSON
 
 ---
 
