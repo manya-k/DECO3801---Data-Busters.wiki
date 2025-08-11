@@ -15,7 +15,7 @@ Built for education and speculative exploration, the game blends **neuroscience 
 
 ## Wiki Pages
 - [Future of Memory](/manya-k/DECO3801---Data-Busters/wiki/Future-Of-Memory) – The narrative setting, timelines, and speculative tech background.
-- [References](/manya-k/DECO3801---Data-Busters/wiki/References) – Curated neuroscience and ethics research grounding the story.
+- [Research](/manya-k/DECO3801---Data-Busters/wiki/References) – Curated neuroscience and ethics research grounding the story.
 - [Tech Stack](/manya-k/DECO3801---Data-Busters/wiki/Tech-Stack) – Full breakdown of the tools, frameworks, and AI powering the experience.
 
 ---
