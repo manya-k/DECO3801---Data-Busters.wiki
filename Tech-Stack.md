@@ -38,7 +38,7 @@ We designed the tech stack with three key priorities:
 ### 3. Frontend — HTML + CSS + JavaScript (**React + Next.js + Three.js + Tailwind + Zustand**). 
 
  
-_`I think we can use Vite instead of Next.js, since the project don't rely on the SSR/SEO. The Independent light backend of Vite is enough and easier to deploy.`_
+_`I think we can use Vite instead of Next.js, since the project don't rely on the SSR/SEO. The Independent light backend of Vite is enough and easier to deploy. And if we need 3D effect, use the React-Three-Fiber + drei might be easier than the original Three.js.`_
 
 
 **Purpose:** Delivers the interactive, evolving visual & auditory experience.  
@@ -46,8 +46,9 @@ _`I think we can use Vite instead of Next.js, since the project don't rely on th
 **Justification:**
 - **React**: Efficient component-driven architecture → easy to manage branching story states  
 - **Next.js**: Optimized build + offline static export for fully local deployment  
-_`- **Vite**: Optimized build + Easily offline static export + Fully local deployment + Light backend support (LLM inter)`_
-- **Three.js**: Interactive 3D scenes, procedural visuals, and immersive world-building  
+- **`Vite`**: Optimized build + Easily offline static export + Fully local deployment + Light backend support (LLM inter)
+- **Three.js**: Interactive 3D scenes, procedural visuals, and immersive world-building
+- **`React-Three-Fiber + drei`**: React-Three-Fiber + drei simplifies Three.js with reusable React components
 - **CSS**: Tailored styling for tone shifts as the narrative evolves  
 - **Tailwind CSS**: Utility-first styling +  Lightweight offline bundle
 - **Zustand**: Minimal global state for React + Re-render only where needed; simple API
