@@ -14,6 +14,10 @@
 [11]    Anderson, M. C., & Green, C. (2001). Suppressing unwanted memories by executive control. Nature, 410(6826), 366–369. https://doi.org/10.1038/35066572  
 [12]    Bessel van der Kolk, M. D. (1997). Posttraumatic Stress Disorder and Memory. 14. https://www.psychiatrictimes.com/view/posttraumatic-stress-disorder-and-memory  
 [13]    MERLOT. (n.d.). The Recovered Memory Project. MERLOT. Retrieved August 11, 2025, from https://www.merlot.org/merlot/viewMaterial.htm?id=234447  
+[14]    Yang, J. (2025). Ethical Issues in Memory Modification Technology: A Scoping Review. Journal of Bioethical Inquiry, 22(2), 359–380. https://doi.org/10.1007/s11673-024-10371-x  
+[15]    González-Márquez, C. (2023). Neuromodulation and memory: Exploring ethical ramifications in memory modification treatment via implantable neurotechnologies. Frontiers in Psychology, 14. https://doi.org/10.3389/fpsyg.2023.1282634  
+[16]    team, N. editorial. (2024, September 30). Brain Erasers: The Science Behind Memory Suppression and Cognitive Reset. NeuroLaunch.Com. https://neurolaunch.com/brain-erasers/  
+
 
 
 
