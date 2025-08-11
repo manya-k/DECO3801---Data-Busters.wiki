@@ -35,15 +35,22 @@ We designed the tech stack with three key priorities:
 
 ---
 
-### 3. Frontend — HTML + CSS + JavaScript (**React + Next.js + Three.js**)
+### 3. Frontend — HTML + CSS + JavaScript (**React + Next.js + Three.js + Tailwind + Zustand**). 
+
+ 
+_`I think we can use Vite instead of Next.js, since the project don't rely on the SSR/SEO. The Independent light backend of Vite is enough and easier to deploy.`_
+
+
 **Purpose:** Delivers the interactive, evolving visual & auditory experience.  
 
 **Justification:**
 - **React**: Efficient component-driven architecture → easy to manage branching story states  
 - **Next.js**: Optimized build + offline static export for fully local deployment  
+_`- **Vite**: Optimized build + Easily offline static export + Fully local deployment + Light backend support (LLM inter)`_
 - **Three.js**: Interactive 3D scenes, procedural visuals, and immersive world-building  
 - **CSS**: Tailored styling for tone shifts as the narrative evolves  
-
+- **Tailwind CSS**: Utility-first styling +  Lightweight offline bundle
+- **Zustand**: Minimal global state for React + Re-render only where needed; simple API
 ---
 
 ### 4. Local Hosting
