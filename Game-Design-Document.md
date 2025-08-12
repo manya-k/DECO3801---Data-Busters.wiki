@@ -1,6 +1,3 @@
-## Title
-**Memory of the Future**
-
 ## Genre
 Narrative-driven speculative art decision-making game
 
