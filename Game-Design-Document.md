@@ -20,9 +20,7 @@ Their decisions shape the world’s evolution and culminate in a unique AI-gener
 ## 2. Storyline
 
 ### Premise
-The player awakens from cryogenic sleep in the year **2075**.  
-Billionaire elites wield advanced neurotechnology to control memory, emotion, and perception.  
-The player must navigate moral, scientific, and social dilemmas to shape the future.
+The playe in the future must navigate moral, scientific, and social dilemmas based on neutech advancements in memories, to shape the future.
 
 **Inspiration:**  
 *Inception*’s blurred lines between memory, dream, and reality.
