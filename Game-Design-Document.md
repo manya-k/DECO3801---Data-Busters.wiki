@@ -74,8 +74,6 @@ The player must navigate moral, scientific, and social dilemmas to shape the fut
 
 ### Audio
 - Ambient futuristic soundtrack
-- Soft AI narration
-
 ---
 
 ## 5. Multiplayer & Collaboration Ideas
