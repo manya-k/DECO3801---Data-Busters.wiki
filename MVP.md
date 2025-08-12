@@ -7,19 +7,15 @@ We chose a small subset of functionality that we think we can implement by this 
 - Basic storyline generation
 - Questions and story output
 - Music (not AI-generated, just pick some audio files)
-- Home screen
-  - Start button
-  - About page - how to play
-- Functional UI with all required UI elements
 - RAG using a small corpus of research papers/articles
 - Singleplayer gameplay
-- Basic art generation
+- Multiplayer? basic structure, no networking
 - Initial story background for each iteration is the same
-- Two options per question
 
-Screens
-- Main page
-- Question screen
+## Screens and gameplay
+- Start, how to play, about
+- Basic gameplay and screens: question (two choices) -> story output (image generated while user is reading story output) -> image
+  - Image generation at each turn
 - TODO ADD THE OTHER ONES
 
 # Functionality for later
