@@ -13,11 +13,11 @@ We designed the tech stack with three key priorities:
 
 ## Core Components
 
-### 1. Local LLM — Ollama + Llama 3.1 + Automatic1111 (SD1.5 + LCM-LoRA)
+### 1. Local LLM — Ollama + Llama 3.1 + ComfyUI (SD1.5 + LCM-LoRA)
 
 `_For the Machine performance issues, consider to use Mistral-7B / Phi-3-mini（Ollama）instead of Llama 3.1 _`
 
-**Purpose:** Generates the branching narrative events and dialogue in real-time. Automatic1111 is used for the picture generation. 
+**Purpose:** Generates the branching narrative events and dialogue in real-time. ComfyUI is used for the picture generation. 
 
 **Justification:**
 - Runs entirely on local hardware → **offline play & full data control**
