@@ -48,7 +48,7 @@ The player in the future must navigate moral, scientific, and social dilemmas ba
 - **AI-Generated Questions**  
   - Backend fetches recent neuroscience papers and uses LLM + RAG to generate dilemmas.
 - **AI-Based processing**
-  - Answers will be typed and will be fed into the RAG which will then use the vector database of research and the answer provided by the user to generate a prompt for the AI image generator.
+  - multiple choices will be given to the user to pick an answer for the user, which will then be fed into the RAG which will then use the vector database of research and the answer provided by the user to generate a prompt for the AI image generator.
 - **AI-Generated Art**  
   - Backend produces speculative art from cumulative decision data.
 
