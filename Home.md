@@ -14,7 +14,7 @@ Built for education and speculative exploration, the game blends **neuroscience 
 ---
 
 ## Wiki Pages
-- [[Game Design Document] (/manya-k/DECO3801---Data-Busters/wiki/Design-Document)) - About the game and gameplay
+- [Game Design Document] (/manya-k/DECO3801---Data-Busters/wiki/Design-Document)) - About the game and gameplay
 - [Installation and How to Set Up](/manya-k/DECO3801---Data-Busters/wiki/Installation-And-Set-Up) - Installation & Run Guide
 - [References](/manya-k/DECO3801---Data-Busters/wiki/References) - Curated neuroscience and ethics research grounding the story.
 - [Tech Stack](/manya-k/DECO3801---Data-Busters/wiki/Tech-Stack) - Full breakdown of the tools, frameworks, and AI powering the experience.
