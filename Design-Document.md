@@ -20,7 +20,7 @@ Their decisions shape the world’s evolution and culminate in a unique AI-gener
 ## 2. Storyline
 
 ### Premise
-The playe in the future must navigate moral, scientific, and social dilemmas based on neutech advancements in memories, to shape the future.
+The player in the future must navigate moral, scientific, and social dilemmas based on neutech advancements in memories, to shape the future.
 
 **Inspiration:**  
 *Inception*’s blurred lines between memory, dream, and reality.
@@ -48,7 +48,7 @@ The playe in the future must navigate moral, scientific, and social dilemmas bas
 - **AI-Generated Questions**  
   - Backend fetches recent neuroscience papers and uses LLM + RAG to generate dilemmas.
 - **AI-Based processing**
-  - Answers will be typed and AI will process and modify the world environment based on the answers provided.
+  - Answers will be typed and will be fed into the RAG which will then use the vector database of research and the answer provided by the user to generate a prompt for the AI image generator.
 - **AI-Generated Art**  
   - Backend produces speculative art from cumulative decision data.
 
