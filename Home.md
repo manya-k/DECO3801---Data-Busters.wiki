@@ -22,6 +22,11 @@ Built for education and speculative exploration, the game blends **neuroscience 
 
 ---
 
+## Documentation
+- [Game Screens UI](/manya-k/DECO3801---Data-Busters/wiki/Project-Screens) - How Screens Work
+
+---
+
 ## Project Status
 - **Current Phase:** Prototype development  
 - **Next Milestone:** Playable MVP with core narrative loop & multiplayer support  
