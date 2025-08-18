@@ -20,10 +20,8 @@ Their decisions shape the world’s evolution and culminate in a unique AI-gener
 ## 2. Storyline
 
 ### Premise
-The player in the future must navigate moral, scientific, and social dilemmas based on neutech advancements in memories, to shape the future.
+The player in the future must navigate moral, scientific, and social dilemmas based on neurotech advancements in memories, to shape the future.
 
-**Inspiration:**  
-*Inception*’s blurred lines between memory, dream, and reality.
 
 ### Story Flow
 1. **Intro Scene**
@@ -31,7 +29,7 @@ The player in the future must navigate moral, scientific, and social dilemmas ba
    - An AI or human guide explains the new society and the player’s unique importance.
 2. **Decision Levels** (10–15 levels)
    - Each level presents a question about neurotechnology applications (e.g., memory editing, emotion control, shared consciousness) drawn from recent research.
-   - Choices affect hidden “world state” variables.
+   - Choices affect the state of the world and lead to new advancements (both good and bad) in the world which is depicted by AI generated images..
 3. **Final Reveal**
    - AI compiles the player’s decisions into a speculative art piece depicting their society’s future.
    - Player receives a narrative epilogue explaining the outcome.
