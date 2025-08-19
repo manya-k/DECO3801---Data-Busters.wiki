@@ -10,10 +10,32 @@ Screens are navigated using **routes** (`react-router-dom`), making it easy to a
 
 ## 2. Folder Structure
 
+📦src
+ ┣ 📂assets                      # Images, sounds, and other static assets
+ ┃ ┣ 📜.DS_Store                 
+ ┃ ┣ 📜background.jpg            # Background Image
+ ┃ ┗ 📜react.svg                 
+ ┣ 📂components
+ ┃ ┣ 📂BasePage
+ ┃ ┃ ┣ 📜BasePage.css            # Basic page setup
+ ┃ ┃ ┗ 📜BasePage.jsx   
+ ┃ ┗ 📂Button
+ ┃ ┃ ┣ 📜Button.css              # Buttons Setup
+ ┃ ┃ ┗ 📜Button.jsx
+ ┣ 📂screens
+ ┃ ┣ 📜BackgroundScreen.css
+ ┃ ┣ 📜BackgroundScreen.jsx      # Story/gameplay screen
+ ┃ ┣ 📜HowToScreen.css
+ ┃ ┣ 📜HowToScreen.jsx           # Instructions/help screen
+ ┃ ┗ 📜MainGameScreen.jsx        
+ ┣ 📜.DS_Store
+ ┣ 📜App.jsx                     # Main routing setup for all screens
+ ┗ 📜main.jsx
+
 ```
 src/
-├── App.jsx                  # Main routing setup for all screens
-├── screens/                 # Each screen has its own component
+├── App.jsx               
+├── screens/                  
 │   ├── MainGameScreen.jsx   # Main menu / landing screen
 │   ├── StoryScreen.jsx      # Story/gameplay screen
 │   └── HowToPlayScreen.jsx  # Instructions/help screen
