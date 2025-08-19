@@ -10,6 +10,7 @@ Screens are navigated using **routes** (`react-router-dom`), making it easy to a
 
 ## 2. Folder Structure
 
+```
 📦src
  ┣ 📂assets                      # Images, sounds, and other static assets
  ┃ ┣ 📜.DS_Store                 
@@ -33,6 +34,8 @@ Screens are navigated using **routes** (`react-router-dom`), making it easy to a
  ┗ 📜main.jsx
 
 ```
+
+
 src/
 ├── App.jsx               
 ├── screens/                  
@@ -41,7 +44,6 @@ src/
 │   └── HowToPlayScreen.jsx  # Instructions/help screen
 ├── assets/                  # Images, sounds, and other static assets
 │   └── background.jpg
-```
 
 ## 3. How Screens Work
 
