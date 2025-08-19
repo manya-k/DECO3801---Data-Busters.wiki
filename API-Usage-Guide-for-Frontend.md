@@ -5,22 +5,17 @@
 ## 1. GET /api/storyline/start?year=YYYY 
 
 **Purpose:** 
-Returns the full story content for the given year, including background, question, and both branching options. 
+Returns the full story background for the given year. 
  
 **Parameters:** 
-* year (required): Year of the narrative (e.g., 2035)
+* year (required): Year of the narrative (e.g., 2037)
 
 **Sample Response:** 
  
 {   
-   "year": 2035,   
-   "background": "In 2035, society is shaken by a breakthrough memory-erasure technique that promises to eliminate traumatic memories within minutes.",   
-   "question": "Should individuals be allowed to erase painful memories?",   
-   "options": {   
-     "yes": "You choose to erase your darkest memories, but find your identity becoming fractured as pieces of your past disappear.",   
-     "no": "You keep your painful memories, growing stronger through them, but continue to struggle with emotional weight."   
-   }   
-}   
+  "year": 2037,   
+  "background": "MemoryCloud™, a global memory storage platform, launches permanent consciousness backup in exchange for behavioral data."   
+}     
 
 
 ⸻
@@ -36,9 +31,9 @@ Fetches only the binary Yes/No question for the specified year.
 **Sample Response:**   
 
 {   
-  "year": 2035,   
-  "question": "Should individuals be allowed to erase painful memories?"   
-}   
+  "year": 2037,   
+  "question": "Would you upload your memories to the cloud in exchange for convenience?"   
+}    
 
 
 ⸻
@@ -55,13 +50,20 @@ Returns the story outcome based on the user’s choice for a given year.
 **Sample Response:**   
    
 {   
-  "year": 2035,   
+  "year": 2037,   
   "choice": "yes",   
-  "result": "You choose to erase your darkest memories, but find your identity becoming fractured as pieces of your past disappear.",   
-  "next_year": 2036   
-}   
+  "result": "You opt in to the service, gaining instant memory access, but also exposing your thoughts to corporate analytics.",   
+  "next_year": 2038   
+}     
 
 
+⸻
+# 🔗 Web Test Examples
+
+- [http://127.0.0.1:8000/api/storyline/start?year=2035](http://127.0.0.1:8000/api/storyline/start?year=2035)
+- [http://127.0.0.1:8000/api/storyline/question?year=2035](http://127.0.0.1:8000/api/storyline/question?year=2035)
+- [http://127.0.0.1:8000/api/storyline/choice?year=2035&choice=no](http://127.0.0.1:8000/api/storyline/choice?year=2035&choice=no)   
+   
 ⸻
 
 # 🧪 curl Testing Examples
