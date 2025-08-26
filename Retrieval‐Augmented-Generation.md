@@ -5,7 +5,7 @@ As per the project brief, the narrative is inspired by speculative fiction and r
 * Current corpus: **27 papers** from the PubMed Central Open Access Subset, retrieved **17 Aug 2025**
 * Search term:
   `"memory"[MeSH Terms] AND "neurotechnology"[All Fields] AND ("ethics"[Subheading] OR "ethics"[All Fields] OR "ethics"[MeSH Terms]) AND "future"[All Fields] AND ("humans"[MeSH Terms]) AND "open access"[filter]`
-* Source: [[PubMed Central](https://www.ncbi.nlm.nih.gov/pmc)](https://www.ncbi.nlm.nih.gov/pmc)
+* Source: [PubMed Central Open Access Subset](https://www.ncbi.nlm.nih.gov/pmc)
 * Access: open-access papers, downloaded in XML format → `backend/rag/source_data/pmc_2025_08_17/pmc_result.xml`
 * Future plan: expand to more diverse sources, including speculative fiction, to enrich storylines
 * Licence info: see `backend/rag/cleaned_data/licences/licenses.md`
