@@ -3,7 +3,7 @@ Narrative-driven speculative art decision-making game
 
 ## Platform
 - Web: React + Three.js frontend
-- Python backend with AI integration
+- Django Python backend with AI integration
 
 ## Target Audience
 Players interested in neuroscience, speculative futures, and interactive art.
@@ -11,7 +11,7 @@ Players interested in neuroscience, speculative futures, and interactive art.
 ---
 
 ## 1. About The Game:
-*Memory of the Future* places the player 50 years into a society where neurotechnology shapes every aspect of life.  
+*Memory of the Future* places the player 15 years into a society where neuro technology shapes every aspect of life.  
 At each level, they face moral and scientific dilemmas based on cutting-edge neuroscience research.  
 Their decisions shape the world’s evolution and culminate in a unique AI-generated speculative art piece, representing the society they have created and educating researchers on the societal impacts of neurotechnology.
 
@@ -20,7 +20,7 @@ Their decisions shape the world’s evolution and culminate in a unique AI-gener
 ## 2. Storyline
 
 ### Premise
-The player in the future must navigate moral, scientific, and social dilemmas based on neurotech advancements in memories, to shape the future.
+The player in the future must navigate moral, scientific, social and ethical dilemmas based on neurotech advancements in memories, to shape the future.
 
 
 ### Story Flow
