@@ -43,7 +43,7 @@ The **`App.jsx`** file defines which URL paths correspond to which screens:
 
 ```jsx
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import {BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import MainGameScreen from "./screens/MainGameScreen.jsx";
 import BackgroundScreen from "./screens/BackgroundScreen.jsx";
 import HowToScreen from "./screens/HowToScreen.jsx";
@@ -69,7 +69,7 @@ export default App;
 **Key Points:**
 
 * `/` → Main menu screen
-* `/story` → Story/game screen
+* `/story` → Story/Background screen
 * `/how-to-play` → How-to-play instructions
 * Adding a new screen means adding a new `Route` here.
 
