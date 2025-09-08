@@ -12,27 +12,33 @@ Screens are navigated using **routes** (`react-router-dom`), making it easy to a
 
 ```
 📦src
- ┣ 📂assets                      # Images, sounds, and other static assets
- ┃ ┣ 📜.DS_Store                 
- ┃ ┣ 📜background.jpg            # Background Image
- ┃ ┗ 📜react.svg                 
+ ┣ 📂assets                       d
+ ┃ ┣ 📜.DS_Store
+ ┃ ┣ 📜Heaven_DavidFesliyan.mp3
+ ┃ ┣ 📜background.jpg
+ ┃ ┗ 📜react.svg
+ ┣ 📂audio
+ ┃ ┗ 📜AudioProvider.jsx
  ┣ 📂components
  ┃ ┣ 📂BasePage
- ┃ ┃ ┣ 📜BasePage.css            # Basic page setup
- ┃ ┃ ┗ 📜BasePage.jsx   
- ┃ ┗ 📂Button
- ┃ ┃ ┣ 📜Button.css              # Buttons Setup
+ ┃ ┃ ┣ 📜BasePage.css
+ ┃ ┃ ┗ 📜BasePage.jsx
+ ┃ ┣ 📂Button
+ ┃ ┃ ┣ 📜Button.css
  ┃ ┃ ┗ 📜Button.jsx
+ ┃ ┣ 📂Dynamic Background
+ ┃ ┃ ┗ 📜LetterGlitch.jsx
+ ┃ ┗ 📜.DS_Store
  ┣ 📂screens
  ┃ ┣ 📜BackgroundScreen.css
- ┃ ┣ 📜BackgroundScreen.jsx      # Story/gameplay screen
- ┃ ┣ 📜HowToScreen.css
- ┃ ┣ 📜HowToScreen.jsx           # Instructions/help screen
- ┃ ┗ 📜MainGameScreen.jsx        
+ ┃ ┣ 📜BackgroundScreen.jsx
+ ┃ ┣ 📜GamePlay.css
+ ┃ ┣ 📜GamePlay.jsx
+ ┃ ┣ 📜HowToScreen.jsx
+ ┃ ┗ 📜MainGameScreen.jsx
  ┣ 📜.DS_Store
- ┣ 📜App.jsx                     # Main routing setup for all screens
+ ┣ 📜App.jsx
  ┗ 📜main.jsx
-
 ```
 
 ## 3. How Screens Work
