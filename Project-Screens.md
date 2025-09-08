@@ -113,3 +113,36 @@ Example: **MainGameScreen**
   </div>
 </div>
 ```
+
+
+# Buttons Design
+
+### Primary Button (.btn-primary)
+- **Purpose:** Used for major actions (e.g., start game, confirm decision).
+- **Visual Style:**
+  - Blue futuristic gradient 
+  - Bold, uppercase Orbitron font
+  - Slight hover scale-up 
+  - Creates a *high-tech holographic* effect
+
+### Secondary Button (.btn-secondary)
+- **Purpose:** Used for secondary or supportive actions.
+- **Visual Style:**
+  - Shares base design with primary button for consistency
+  - Slightly muted hover effect (blue-gray tones)
+  - Feels less dominant but still futuristic
+
+### Back Button (.btn-back)
+- **Purpose:** Quick navigation, always visible at top-left corner.
+- **Visual Style:**
+  - Compact design with smaller padding and font size
+  - Neutral gray-black gradient
+  - Softer glow/shadow for less emphasis
+  - Fixed positioning (`top: 1.5rem; left: 1.5rem;`) with high z-index
+  - Hover effect slightly brightens + lifts
+
+### Common Design Elements
+- **Font:** All buttons use the Orbitron font for a futuristic, tech-driven feel.
+- **Text:** Uppercase with letter spacing for readability and uniformity.
+- **Transitions:** Smooth `0.3s ease` animations on hover for modern polish.
+- **Shadows/Glows:** Each button uses layered shadows to simulate neon lighting.
