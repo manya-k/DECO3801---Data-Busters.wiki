@@ -6,3 +6,6 @@ Once the question and four options are generated, starting the generation of 4 i
 
 # Workflow
 <img width="1098" height="844" alt="new_image_flow drawio" src="https://github.com/user-attachments/assets/ddb9c2d4-767c-444a-ac24-2a2f1d0bb1ff" />
+
+# Performance Verification
+Takes around 2 mins to generate 4 images. If given user enough time to consider questions, should be able to display image once a choice is made.
