@@ -1,31 +1,39 @@
-As per the project brief, the narrative is inspired by speculative fiction and real-world neuroscience research. The system uses retrieval-augmented generation (RAG): an LLM retrieves relevant chunks from a document corpus and uses them to create new narrative developments.
+As per the project brief, the narrative is inspired by speculative fiction and real-world neuroscience research. The system uses retrieval-augmented generation (RAG): an LLM retrieves relevant chunks from a document corpus and uses them to create new narrative developments. The RAG pipeline is broken up into the following stages:
 
 # 1. Data Sourcing
 
-The current corpus consists of 27 papers from the PubMed Central Open Access Subset, retrieved on 17 August 2025 using a targeted search string combining terms on memory, neurotechnology, ethics, and the future.
+## PubMed Central documents
 
-I used the following search query:
+The current corpus includes 27 papers from the PubMed Central Open Access Subset, retrieved on 17 August 2025 using a search query combining terms on memory, neurotechnology, ethics, and the future.
+
+This is the search query I used:
 ```
 memory"[MeSH Terms] AND "neurotechnology"[All Fields] AND ("ethics"[Subheading] OR "ethics"[All Fields] OR "ethics"[MeSH Terms]) AND "future"[All Fields] AND ("humans"[MeSH Terms]) AND "open access"[filter]
 ```
 
-Papers were downloaded in XML format and stored at `backend/rag/source_data/pmc_2025_08_17/pmc_result.xml`. PubMed was chosen for its open-access licensing, ensuring content is usable within the project. Licence information for all documents is recorded in `backend/rag/cleaned_data/licences/licenses.md`.
+Papers were downloaded in XML format and stored at `backend/rag/source_data/pmc_2025_08_17/pmc_result.xml`. I chose the PubMed Central Open Access Subset to ensure that the articles retrieved would be legally usable within the project. See information about these articles (e.g. authors, licence info) in `backend/rag/cleaned_data/metadata/pmc_metadata.md`.
 
-In the future, the corpus will expand to include additional scientific and speculative fiction sources to broaden the narrative possibilities.
+## Other documents
+
+I tried expanding the search query above for PMC articles but found that some of the resulting articles had little relevance to the project's potential storyline. Because of this, I decided to look for additional documents manually. These documents include news articles, medical articles, and YouTube video transcripts.
+
+At the moment, the documents are based mainly on verifiable facts and science, but the brief also mentions "speculative fiction" as a potential document source, which I believe could lead to more diverse and interesting storylines. I am currently looking into including additional speculative fiction sources to broaden the narrative possibilities, but I have struggled to find such resources that aren't limited by copyright.
+
+To add more documents, add a `.txt` file in `backend/rag/cleaned_data` and information about the document in `backend/rag/cleaned_data/metadata/other_metadata.md`. This info should include (at a minimum) the `.txt` filename, document author/s, licensing information (if the document was accessed under a licence such as Creative Commons which requires licensing info to be provided) and the source of the document. (I might change the details of this process in the future.)
 
 # 2. Data Cleaning
 
-A Python script located at `backend/rag/data_cleaning/clean_xml.py` processes the downloaded XML file/s, extracting raw article text and licence information while removing XML formatting artefacts. Cleaned text is stored in `backend/rag/cleaned_data`.
+A Python script located at `backend/rag/data_cleaning/clean_xml.py` processes the XML file/s downloaded from PMC, extracting raw article text and licence information while removing XML formatting artefacts. Cleaned text is stored in `backend/rag/cleaned_data`. Upon adding more XML files from PMC, add the paths to these files to the `XML_PATHS` variable in `backend/rag/data_cleaning/clean_xml.py`.
 
 # 3. Vector Database Generation
 
-The system uses FAISS with CPU support (`faiss-cpu`) to build the vector database, allowing compatibility without GPU hardware. Database files are stored in `backend/rag/db/faiss_db` and generated via the setup script `backend/rag/setup.py`. Embeddings are produced using Phi 3 Mini through Ollama, selected for its balance of efficiency and quality on limited hardware.
+The system uses FAISS with CPU support (`faiss-cpu`) to build the vector database, allowing compatibility without GPU hardware. Database files are stored in `backend/rag/db/faiss_db` and generated via the setup script `backend/rag/setup.py`. Embeddings are produced using `nomic-embed-text`, selected for its balance of efficiency and quality on limited hardware.
 
-
+See `backend/shared/constants.py` and the constant there (`OLLAMA_EMBED_MODEL`) if you want to update the model used to generate embeddings. Note that you will need to pull whichever model you use beforehand.
 
 # 4. Chunk Retrieval
 
-Relevant chunks are retrieved through an API that accepts POST requests. The following request protocol was specified by Iris for compatibility with the narrative generation.
+Relevant chunks are retrieved through an API that accepts POST requests only. The following request protocol was agreed on by Iris and I for compatibility with the narrative generation.
 
 Request structure:
 ```
@@ -42,7 +50,8 @@ Return structure:
   {
    "text": "chunk content",
    "meta": {
-    "title": "article title of the source article"
+    "title": "original title of the source document",
+    (more metadata will be added soon, only the title is guaranteed to be available for now)
    }
   }, ...
  ]
@@ -53,3 +62,5 @@ Return structure:
 
 - Vector database creation is resource- and time-intensive and will happen automatically when you first run the backend. Be warned!
 - Before running the pipeline, ensure that the setup instructions in `backend/README.md` are followed, including installation of the required LLM.
+- If the vector database files (`index.faiss`, `index.pkl`)`backend/rag/db/faiss_db` are already present, re-creation of these files will be skipped. If you want to regenerate these files (e.g. if more documents have been added), delete or more these files out of this directory before running the backend.
+- To skip RAG system setup, set `SKIP_RAG_SETUP` in `backend/rag/config.py` to `True`. However, if you do this, then the RAG service won't be available while playing the game which may lead to issues.
