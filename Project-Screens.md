@@ -12,7 +12,7 @@ Screens are navigated using **routes** (`react-router-dom`), making it easy to a
 
 ```
 📦src
- ┣ 📂assets                       d
+ ┣ 📂assets                       
  ┃ ┣ 📜.DS_Store
  ┃ ┣ 📜Heaven_DavidFesliyan.mp3
  ┃ ┣ 📜background.jpg
