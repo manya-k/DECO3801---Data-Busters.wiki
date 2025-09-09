@@ -15,7 +15,7 @@ Papers were downloaded in XML format and stored at `backend/rag/source_data/pmc_
 
 ## Other documents
 
-I tried expanding the search query above for PMC articles but found that some of the resulting articles had little relevance to the project's potential storyline. Because of this, I decided to look for additional documents manually. These documents include news articles, medical articles, and YouTube video transcripts.
+I tried expanding the search query above for PMC articles but found that some of the resulting articles had little relevance to the project's potential storyline. Because of this, I decided to look for additional documents manually. These documents include news articles, medical articles, and YouTube video transcripts. `.txt` versions of these documents can be found in `backend/rag/cleaned_data` with sources and references in `backend/rag/cleaned_data/metadata/other_metadata.md`.
 
 At the moment, the documents are based mainly on verifiable facts and science, but the brief also mentions "speculative fiction" as a potential document source, which I believe could lead to more diverse and interesting storylines. I am currently looking into including additional speculative fiction sources to broaden the narrative possibilities, but I have struggled to find such resources that aren't limited by copyright.
 
