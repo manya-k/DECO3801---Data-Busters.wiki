@@ -1,5 +1,9 @@
 # Prerequsites
 - should be able to get image_text for each generated option from database.
+- download ComfyUI from [ComfyUI official](https://www.comfy.org/download)
+- download dreamshaper v7 model from [civitai](https://civitai.com/models/4384?modelVersionId=109123)
+- put the downloaded dreamshaper_7.safetensors under ComfyUI/models/checkpoints
+- have ComfyUI running on port 8000, use the default text to image workflow, load the checkpoint in node 1 
 
 # Strategy
 Once the question and four options are generated, starting the generation of 4 images right away in the background, if user makes a choice, serve that if the image is already ready, otherwise wait for maximum 25 seconds for image fetching, if failed, show a fallback image (image displayed for the last question).
