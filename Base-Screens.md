@@ -1,102 +1,78 @@
 # BasePage Wiki
 
-This document explains how the **BasePage system** works, which provides the **shared 3D animated background** and layout wrapper for all screens.
+This explains how to use the **BasePage** system. It gives every screen a **shared animated background** (`LetterGlitch`) and a wrapper for your content.
+
+* Always shows an animated background (Letter Glitch).
+* Keeps layout consistent across screens.
+* Your content goes **on top** of the background.
 
 ---
 
-## 1. Purpose
+## How to Use
 
-The `BasePage` component:
-
-* Renders a **3D animated background sphere** using **React Three Fiber (`@react-three/fiber`)** and **drei** utilities.
-* Ensures **consistent layout and styling** for all screens.
-* Allows developers to place UI content *on top of the 3D scene* without interfering with background rendering.
-
-All screens in `/screens` are wrapped in `<BasePage>...</BasePage>`.
-
----
-
-## 2. How It Works
-
-### 2.1 Auto-Rotating Sphere
-
-```jsx
-function AutoRotateSphere() {
-  const groupRef = useRef();
-  const texture = useTexture(highRes);
-
-  useFrame(() => {
-    if (groupRef.current) groupRef.current.rotation.y += 0.0008;
-  });
-
-  return (
-    <group ref={groupRef}>
-      <Sphere args={[50, 64, 64]} scale={[-1, 1, 1]}>
-        <meshBasicMaterial map={texture} side={2} />
-      </Sphere>
-    </group>
-  );
-}
-```
-
-* Creates a **large sphere** with an **inverted texture** (so the camera is inside).
-* Slowly rotates around the Y-axis (`rotation.y`).
-* Uses the high-resolution image `background.jpg` as a texture.
-
-This creates a moving panoramic background effect.
-
----
-
-### 2.2 BasePage Layout
-
-```jsx
-export default function BasePage({ children }) {
-  return (
-    <div className="screen">
-      <Canvas ...>  {/* 3D background rendering */}
-        <ambientLight intensity={0.5} />
-        <AutoRotateSphere />
-        <OrbitControls enableZoom={false} enablePan={false} ... />
-      </Canvas>
-
-      <div style={{ position: "relative", zIndex: 1 }}>
-        {children}   {/* UI content goes here */}
-      </div>
-    </div>
-  );
-}
-```
-
-* **Canvas**: Creates a WebGL rendering area for the background.
-* **OrbitControls**: Allows smooth camera movement but disables zoom/pan for a fixed experience.
-* **Children**: Every screen’s content is rendered *above the background* using a higher z-index.
-
----
-
-## 3. Using BasePage
-
-To use `BasePage`, simply wrap your screen JSX inside it:
+Wrap your screen inside `<BasePage>`:
 
 ```jsx
 <BasePage>
-  <h1 className="title">My New Screen</h1>
-  <Button action={() => navigate("/")} title="Back" />
+  <h1>My Screen</h1>
+  <button>Click Me</button>
 </BasePage>
 ```
 
-This ensures:
-
-* The **3D animated background** always renders behind your content.
-* Your UI content remains **interactive**.
-* Styling is consistent across screens.
+This automatically adds the glitch background behind your content.
 
 ---
 
-## 4. Extending BasePage
+## How It Works
 
-If you want to modify `BasePage`:
+* **Background**: `<LetterGlitch>` (canvas animation).
+* **Foreground**: `<div className="content">` where your UI goes.
+* Background is `aria-hidden` so it’s ignored by screen readers.
 
-* Change the **background texture** in `AutoRotateSphere`.
-* Adjust **rotation speed** in `useFrame`.
-* Add more **3D objects** to the scene for variety.
-* Modify **OrbitControls** to allow/disable rotation or damping.
+---
+
+## Changing Background Settings
+
+`LetterGlitch` supports props (attributes):
+
+```jsx
+<LetterGlitch 
+  glitchSpeed={80}          // Speed of glitch effect (lower = slower, 0 = fastest)
+  glitchColors={["#fff", "#0f0", "#0ff"]} // Colors
+  centerVignette={true}     // Dark circle fade in center
+  outerVignette={true}      // Dark fade on edges
+  smooth={true}             // Smooth color blending
+/>
+```
+
+### Common changes:
+
+* **Speed**
+
+  * `glitchSpeed={0}` → fastest (heaviest).
+  * `glitchSpeed={100}` → slower, lighter.
+
+* **Colors**
+
+  ```jsx
+  glitchColors={["#ff0000", "#00ff00", "#0000ff"]}
+  ```
+
+* **Vignettes**
+
+  * `centerVignette` → focus in the middle.
+  * `outerVignette` → fade edges.
+
+* **Smooth**
+
+  * `true` = gradual color transitions.
+  * `false` = sharp glitchy effect.
+
+---
+
+## Source:
+
+Background effect comes from **ReactBits Letter Glitch**:
+[https://www.reactbits.dev/backgrounds/letter-glitch](https://www.reactbits.dev/backgrounds/letter-glitch)
+
+We use a **local copy** (`/Dynamic Background/LetterGlitch.jsx`) so it’s customizable.
