@@ -10,8 +10,6 @@ Once the question and four options are generated, starting the generation of 4 i
 
 # Endpoints
 - post payload: http://127.0.0.1:8000/prompt
-`body = {'prompt': prompt_payload['prompt'], 'client_id': CLIENT_ID}
-    response = requests.post(f'{COMFYUI_BASE_URL}/prompt', json = body)`
 - retrieve image location: http://127.0.0.1:8000/history
 - fetch PNG bytes: http://127.0.0.1:8000/view
 
