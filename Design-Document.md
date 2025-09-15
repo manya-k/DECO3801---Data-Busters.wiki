@@ -24,9 +24,8 @@ The player in the future must navigate moral, scientific, social and ethical dil
 
 
 ### Story Flow
-1. **Intro Scene**
-   - Player wakes up in a sterile, futuristic penthouse.
-   - An AI or human guide explains the new society and the player’s unique importance.
+1. **Background Scene*
+   - Player is chosen as the decision maker for a group of people to understand and take important decisions on upcoming neurotechnological advancements and whether they should be allowed or not. They must consider the ethical, social and political effects of the neurotechnology to see what is good for their community and the world. 
 2. **Decision Levels** (10–15 levels)
    - Each level presents a question about neurotechnology applications (e.g., memory editing, emotion control, shared consciousness) drawn from recent research.
    - Choices affect the state of the world and lead to new advancements (both good and bad) in the world which is depicted by AI generated images..
