@@ -98,6 +98,7 @@ Each major UI part has its own token group. For example:
 }
 ```
 
+Note: The SVG for Icons in Toolbar are Sourced from [here](https://lucide.dev/icons/)
 ---
 
 ## 5. Modifying Pages
