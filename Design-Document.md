@@ -65,6 +65,8 @@ The player in the future must navigate moral, scientific, social and ethical dil
 
 WireFrames: [Figma Lo-Fi Wireframes](https://www.figma.com/design/UbDXWcFIglT5tBWpP0RUJr/DECO3801-Wireframes?node-id=0-1&t=Thgb0L8a1rAYfrG5-1)
 
+Heuristic Analysis (Existing Apps): [Heutistics](https://docs.google.com/document/d/1J8fUrJ4WU-7kM3Zk8D7PBEUzDaYQHd8RFqRcgGzBl8g/edit?usp=sharing)
+
 ### Audio
 - Ambient futuristic soundtrack
 ---
