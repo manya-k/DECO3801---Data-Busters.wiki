@@ -86,3 +86,9 @@ The provider is written so it can be extended:
 * Add **crossfade** between tracks (placeholder `crossfadeMs` already exists).
 * Save **user preferences** (volume/mute) in `localStorage`.
 * Support **sound effects (SFX)** by adding a second `<audio>` channel. (Text to Speech)
+
+---
+
+## Source
+
+The audio used are royalty free and were sourced from [here](https://www.fesliyanstudios.com/royalty-free-music/download/heaven/2406)
