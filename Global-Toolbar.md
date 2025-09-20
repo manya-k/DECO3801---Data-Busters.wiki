@@ -1,70 +1,76 @@
 # Global Toolbar
 
 The **Global Toolbar** is a top-right floating control bar for **audio, theme, and accessibility** features.
-It is styled by `GlobalToolbar.css` and wired with logic from `theme.js` and `AudioProvider`.
+It is styled by `GlobalToolbar.css` and wired with logic from `theme.js`, `AudioProvider`, and (for narration) `useTTS`.
 
 ---
 
 ## 1. Features
 
-* **Audio Controls**
+### Audio Controls
 
-  * Mute / Unmute toggle
-  * Play & Pause buttons
-  * Volume slider (`0–1` with `0.01` steps)
+* Mute / Unmute
+* Play & Pause
+* Volume slider (`0–1`, step `0.01`)
 
-* **Theme Controls**
+### Theme Controls
 
-  * Toggle between **light** and **dark** mode
-  * Respects system preference (`prefers-color-scheme`) when no explicit theme is set
-  * Stores theme choice in `localStorage`
+* Toggle **light / dark**
+* Respects OS preference (`prefers-color-scheme`) if no explicit theme
+* Persists choice in `localStorage`
 
-* **Accessibility / Future Controls**
+### Accessibility
 
-  * Placeholder for text size adjustments (TBD)
+* **Text Size**: A− / Reset / A+
+  (persisted as `textZoom`, clamped between `0.85–1.35`)
+* **Text-to-Speech (TTS)** via `useTTS` hook
+  (ducks BGM, silent preload, persisted as `tts_enabled`)
 
 ---
 
 ## 2. Structure
 
+### 2.1 Global Toolbar
+
 ```jsx
 <div className="gtb" role="toolbar">
-  {/* Audio Group */}
+  {/* Audio */}
   <div className="gtb-group">
-    <button>Mute/Unmute</button>
-    <button>Play</button>
-    <button>Pause</button>
+    <button onClick={onToggleMute}>Mute/Unmute</button>
+    <button onClick={play}>Play</button>
+    <button onClick={pause}>Pause</button>
     <input type="range" className="gtb-slider" />
   </div>
 
-  {/* Appearance Group */}
+  {/* Appearance */}
   <div className="gtb-group">
-    <button disabled>Text Size</button>
+    <div className="gtb-textsize">{/* A− / Reset / A+ */}</div>
     <button onClick={toggleTheme}>Light/Dark</button>
   </div>
 </div>
 ```
 
-Each group (`.gtb-group`) contains buttons styled consistently with tokens (`--gtb-bg`, `--gtb-fg`, `--gtb-hover`, etc.).
+### 2.2 How it works
+
+* `useBgm()` → provides mute, volume, play, pause.
+* `applyZoom()` → updates a CSS var (`--text-zoom`) and persists.
+* `toggleTheme()` → flips theme, syncs with `<html data-theme="...">`.
 
 ---
 
 ## 3. Theme Logic
 
-Handled in **`theme.js`**:
-
-* **Effective Theme** = explicit `data-theme` or system preference.
-* **toggleTheme()** → flips light/dark, updates DOM + `localStorage`.
-* **cycleTheme()** → rotates through dark → light → auto.
-* **onSystemThemeChange(cb)** → subscribes to OS theme changes when in auto mode.
-
 ```js
-// Flip theme immediately
-const next = toggleTheme(); // 'light' or 'dark'
-setEffectiveTheme(next);
+// theme.js
+const next = toggleTheme();  // 'light' or 'dark'
+setEffectiveTheme(next);     // update React state
 ```
 
-Applied by setting the attribute on `<html>`:
+* **Effective Theme** = explicit `data-theme` OR system preference.
+* `cycleTheme()` → dark → light → auto.
+* `onSystemThemeChange(cb)` → listens for OS changes (when auto).
+
+Applied via attribute:
 
 ```html
 <html data-theme="dark">
@@ -74,28 +80,29 @@ Applied by setting the attribute on `<html>`:
 
 ## 4. Styling
 
-* Toolbar is styled in `GlobalToolbar.css` using tokens:
+### 4.1 Core tokens
 
-  * **Background** → `--gtb-bg` (glass blur)
-  * **Text/Icons** → `--gtb-fg`, `--gtb-fg-muted`
-  * **Buttons** → hover background (`--gtb-hover`) + radius/spacing tokens
-  * **Slider** → track (`--gtb-track`) + thumb glow (`--gtb-thumb-glow`)
+```css
+:root {
+  --text-zoom: 1;  
+  --text-zoom-min: 0.85;
+  --text-zoom-max: 1.35;
+  --text-zoom-capped: clamp(var(--text-zoom-min), var(--text-zoom), var(--text-zoom-max));
+}
+html { font-size: calc(16px * var(--text-zoom-capped)); }
+```
 
-Example:
+### 4.2 Toolbar basics
 
 ```css
 .gtb {
-  position: fixed;
-  top: 12px; right: 12px;
-  display: inline-flex;
-  gap: var(--gtb-gap);
-  background: var(--gtb-bg);
-  color: var(--gtb-fg);
+  position: fixed; top: 12px; right: 12px;
+  display: inline-flex; gap: var(--gtb-gap);
+  background: var(--gtb-bg); color: var(--gtb-fg);
   backdrop-filter: blur(6px);
 }
 .gtb-btn {
-  border: none;
-  background: transparent;
+  border: none; background: transparent;
   border-radius: var(--gtb-btn-radius);
 }
 ```
@@ -104,25 +111,47 @@ Example:
 
 ## 5. How to Modify
 
-* **Add a new control** → put it inside a `.gtb-group` with class `.gtb-btn`.
-* **Change icons** → replace SVG with another Lucide (or custom) icon.
-* **Customize theme colors** → edit tokens in `tokens.css`:
+### 5.1 Add new control
+
+Put inside a `.gtb-group` and style with `.gtb-btn`.
+
+### 5.2 Change icons
+
+Swap inline SVG → another Lucide or custom SVG.
+
+### 5.3 Customize theme colors
 
 ```css
-:root[data-theme="light"] {
-  --gtb-bg: rgba(245,248,255,.6);
-  --gtb-fg: #0f172a;
-}
-:root[data-theme="dark"] {
-  --gtb-bg: rgba(12,14,20,.62);
-  --gtb-fg: #ffffff;
-}
+:root[data-theme="light"] { --gtb-bg: rgba(245,248,255,.6); --gtb-fg: #0f172a; }
+:root[data-theme="dark"]  { --gtb-bg: rgba(12,14,20,.62);  --gtb-fg: #fff; }
 ```
 
-* **Per-page override** → redefine tokens in a wrapper:
+### 5.4 Per-page overrides
 
 ```css
-.page-intro {
-  --gtb-bg: rgba(255,0,100,.3); /* pink glow only on intro page */
-}
+.page-intro { --gtb-bg: rgba(255,0,100,.3); }
 ```
+
+### 5.5 Text zoom handler
+
+```js
+const applyZoom = (z) => {
+  const clamped = Math.min(1.35, Math.max(0.85, z));
+  document.documentElement.style.setProperty("--text-zoom", clamped);
+  localStorage.setItem("textZoom", clamped);
+};
+```
+
+### 5.6 TTS hook usage
+
+```js
+import useTTS from "../hooks/useTTS";
+const { speak, cancel, supported } = useTTS(true, 0.25);
+
+useEffect(() => {
+  if (supported) speak("Welcome!");
+  return cancel; // stop on unmount
+}, []);
+```
+
+---
