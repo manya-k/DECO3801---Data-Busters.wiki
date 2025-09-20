@@ -1,5 +1,3 @@
-# 🎛️ CSS & Theming Guide
-
 The project uses **`tokens.css`** as the foundation for all design choices.
 Everything (colors, fonts, sizes, shadows, motion) is stored as **CSS variables** so you can change one place and update the whole UI.
 
