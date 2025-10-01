@@ -1,0 +1,49 @@
+Currently in the game, there is a delay between turns as the LLM and image generation services run. We introduced "fun facts" as a way to keep the player entertained during this delay.
+
+# What are fun facts?
+
+For each RAG source document, there are five fun facts currently stored. Here is an example for a research paper about false memories:
+
+> Human memory is not like a perfect computer recording; instead, it's a complex system that reconstructs events and is surprisingly prone to errors and distortions, despite its vital role in learning and daily life.
+
+See backend/rag/fun_facts/fun_facts.json for the full list of these fun facts.
+
+During gameplay, while a player is waiting for their next turn, some of these fun facts will be displayed so the player has something to read through and explore.
+
+# Retrieval of fun facts
+
+## API
+
+Call the API at `rag/fun_facts` with a POST request to retrieve fun facts based on the current game state.
+
+```
+Input format: no data given
+    
+Return format: {
+    "data": [
+        {
+            "fact": "the fact text, probably single sentence",
+            "link": "link to the original document",
+            "link_text": "text to display for the link e.g. 'Cambridge Core article'"
+        },
+        ...
+        (one item for each fact)
+    ]
+}
+```
+
+The constant `NUM_FUN_FACTS` in backend/rag/fun_facts/retrieve_fun_facts.py will determine the number of fun facts retrieved on each call.
+
+## Logic
+
+Based on whichever documents were retrieved in the last retrieval call to the RAG system, fun facts from those documents will be selected. If that doesn't give enough fun facts, some more will be selected from other sources at random.
+
+Fun facts that have been previously returned the fewest number of times are prioritised to minimise repetition.
+
+# Adding documents and fun facts
+
+
+After adding a new document, you will need to add fun facts for it. There are two options here:
+
+- Add them manually in backend/rag/fun_facts/fun_facts.json; or
+- Run backend/rag/fun_facts/setup.py to create fun facts for new documents automatically using Google Gemini. Note that you will need an API key (see Google AI studio) and add it as an environment variable: on Linux or MacOS, `export GEMINI_API_KEY=<YOUR_API_KEY_HERE>`.
