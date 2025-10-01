@@ -19,8 +19,6 @@ I tried expanding the search query above for PMC articles but found that some of
 
 At the moment, the documents are based mainly on verifiable facts and science, but the brief also mentions "speculative fiction" as a potential document source, which I believe could lead to more diverse and interesting storylines. I am currently looking into including additional speculative fiction sources to broaden the narrative possibilities, but I have struggled to find such resources that aren't limited by copyright.
 
-To add more documents, add a `.txt` file in `backend/rag/cleaned_data` and information about the document in `backend/rag/cleaned_data/metadata/other_metadata.md`. This info should include (at a minimum) the `.txt` filename, document author/s, licensing information (if the document was accessed under a licence such as Creative Commons which requires licensing info to be provided) and the source of the document. (I might change the details of this process in the future.)
-
 # 2. Data Cleaning
 
 A Python script located at `backend/rag/data_cleaning/clean_xml.py` processes the XML file/s downloaded from PMC, extracting raw article text and licence information while removing XML formatting artefacts. Cleaned text is stored in `backend/rag/cleaned_data`. Upon adding more XML files from PMC, add the paths to these files to the `XML_PATHS` variable in `backend/rag/data_cleaning/clean_xml.py`.
@@ -48,19 +46,30 @@ Return structure:
 {
  "items": [
   {
-   "text": "chunk content",
-   "meta": {
-    "title": "original title of the source document",
-    (more metadata will be added soon, only the title is guaranteed to be available for now)
-   }
-  }, ...
+    "text": chunk text content,
+    "metadata": document metadata,
+    "id": chunk id
+  },
+  ...
  ]
 }
 ```
 
+# Adding more documents
+
+To add more documents:
+
+- Add a `.txt` file in `backend/rag/cleaned_data`
+- Add information about the document in `backend/rag/cleaned_data/metadata/other_metadata.json`. This info should include:
+  - The `.txt` filename
+  - The document's title
+  - document author/s
+  - licensing information, if the document was accessed under a licence such as Creative Commons which requires licensing info to be provided
+  - A link to the document's source and link text e.g. "DARPA website"
+- You should also add fun facts for this new document - see the fun facts wiki page.
+
 # Notes
 
 - Vector database creation is resource- and time-intensive and will happen automatically when you first run the backend. Be warned!
-- Before running the pipeline, ensure that the setup instructions in `backend/README.md` are followed, including installation of the required LLM.
-- If the vector database files (`index.faiss`, `index.pkl`)`backend/rag/db/faiss_db` are already present, re-creation of these files will be skipped. If you want to regenerate these files (e.g. if more documents have been added), delete or more these files out of this directory before running the backend.
-- To skip RAG system setup, set `SKIP_RAG_SETUP` in `backend/rag/config.py` to `True`. However, if you do this, then the RAG service won't be available while playing the game which may lead to issues.
+- Before running the pipeline, ensure that the setup instructions in `README.md` are followed, including installation of the required LLM.
+- To skip RAG system setup, set `UPDATE_RAG` in `backend/rag/config.py` to `False`. However, if you do this, then the RAG service may not be available or updated while playing the game which may lead to issues.
