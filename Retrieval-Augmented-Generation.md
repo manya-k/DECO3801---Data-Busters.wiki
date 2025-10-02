@@ -60,13 +60,31 @@ Return structure:
 To add more documents:
 
 - Add a `.txt` file in `backend/rag/cleaned_data`
-- Add information about the document in `backend/rag/cleaned_data/metadata/other_metadata.json`. This info should include:
+- Add metadata about the document in `backend/rag/cleaned_data/metadata/other_metadata.json`. See below. This info should include:
   - The `.txt` filename
   - The document's title
   - document author/s
   - licensing information, if the document was accessed under a licence such as Creative Commons which requires licensing info to be provided
   - A link to the document's source and link text e.g. "DARPA website"
+  - Whether this document is fiction
 - You should also add fun facts for this new document - see the fun facts wiki page.
+
+## Document metadata
+
+For each document, insert an entry to the top-level object following the below structure. See the existing metadata for examples.
+```
+"<filename>.txt": {
+    "title": "<document title e.g. Restoring Active Memory Program Poised to Launch>",
+    "licence": "<document licence info>",
+    "authors": [
+        "<author name>",
+        ...
+    ],
+    "link_text": "<text to display in a link to the original document e.g. DARPA website>",
+    "link": "<link to original document>",
+    "is_fiction": true/false, assumed to be false if not given
+}
+```
 
 # Notes
 
