@@ -42,8 +42,14 @@ Fun facts that have been previously returned the fewest number of times are prio
 
 # Adding documents and fun facts
 
-
 After adding a new document, you will need to add fun facts for it. There are two options here:
 
-- Add them manually in backend/rag/fun_facts/fun_facts.json; or
-- Run backend/rag/fun_facts/setup.py to create fun facts for new documents automatically using Google Gemini. Note that you will need an API key (see Google AI studio) and add it as an environment variable: on Linux or MacOS, `export GEMINI_API_KEY=<YOUR_API_KEY_HERE>`.
+## Add fun facts manually
+
+You can add the document's fun facts manually in `backend/rag/fun_facts/fun_facts.json`. This document is structured as an object with source document filenames as keys and a list of fun facts (strings) as values. See the file for examples.
+
+For fictional documents, since it is hard to produce factual statements from the text, you can provide an empty list.
+
+## Run a script to generate fun facts
+
+Run `backend/rag/fun_facts/setup.py` from the `backend` folder to create fun facts for new documents automatically using Google Gemini. Note that you will need an API key (see Google AI studio) and add it as an environment variable: on Linux or MacOS, `export GEMINI_API_KEY=<YOUR_API_KEY_HERE>`. Gemini Flash 2.0 is used.
