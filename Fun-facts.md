@@ -52,4 +52,4 @@ For fictional documents, since it is hard to produce factual statements from the
 
 ## Run a script to generate fun facts
 
-Run `backend/rag/fun_facts/setup.py` from the `backend` folder to create fun facts for new documents automatically using Google Gemini. Note that you will need an API key (see Google AI studio) and add it as an environment variable: on Linux or MacOS, `export GEMINI_API_KEY=<YOUR_API_KEY_HERE>`. Gemini Flash 2.0 is used.
+Run `backend/rag/fun_facts/setup.py` from the `backend` folder to create fun facts for new documents automatically using Ollama. This uses the same model as the one currently being used for the rest of the backend (currently `phi3:3.8b`). Ensure you have followed the Ollama setup instructions in `README.md` before running this file.
