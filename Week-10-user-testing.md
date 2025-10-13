@@ -30,6 +30,7 @@ For each interview:
 3. Do you think the storyline was immersive and compelling? Did it evolve in a meaningful way?
 4. How clearly did the experience communicate the consequences of choices through changing visuals, audio, and story changes?
 5. Did you have any issues with the UI or UX?
+6. Do you have anything else to add?
 
 # Individual interview results
 
