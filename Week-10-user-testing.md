@@ -35,3 +35,4 @@ For each interview:
 # Individual interview results
 
 - [Interview 1](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-1)
+- [Interview 2](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-2)
