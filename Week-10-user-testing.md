@@ -23,6 +23,6 @@ For each interview:
 - No identifying or potentially identifying information about participants was recorded.
 - Participants were informed that the some of the content seen in the game would be AI generated and could contain potentially distressing topics.
 
-# Interview results
+# Individual interview results
 
-- 
+- [Interview 1](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-1)
