@@ -23,6 +23,14 @@ For each interview:
 - No identifying or potentially identifying information about participants was recorded.
 - Participants were informed that the some of the content seen in the game would be AI generated and could contain potentially distressing topics.
 
+# Interview questions
+
+1. Did you find the app usable? Were there any points where you were confused?
+2. If you saw this an exhibit in a museum, would you want to interact with it? Why/why not?
+3. Do you think the storyline was immersive and compelling? Did it evolve in a meaningful way?
+4. How clearly did the experience communicate the consequences of choices through changing visuals, audio, and story changes?
+5. Did you have any issues with the UI or UX?
+
 # Individual interview results
 
 - [Interview 1](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-1)
