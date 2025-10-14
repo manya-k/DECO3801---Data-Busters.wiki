@@ -26,7 +26,7 @@ Built for education and speculative exploration, the game blends **neuroscience 
 - [Screen System & Structure](/manya-k/DECO3801---Data-Busters/wiki/Screen-System-&-Structure) - How Screens Work
 - [Screensaver & Idle System](/manya-k/DECO3801---Data-Busters/wiki/Screensaver-&-Idle-System) - Title Screen (Screensaver)
 - [Game Play Screen](/manya-k/DECO3801---Data-Busters/wiki/Game-Play-Screen) - Game Play Screen
-- [Background Audio](/manya-k/DECO3801---Data-Busters/wiki/Background-Audio) - Background Audio
+- [AudioProvider](/manya-k/DECO3801---Data-Busters/wiki/AudioProvider) - Background Audio
 - [CSS Styling](/manya-k/DECO3801---Data-Busters/wiki/CSS) - CSS
 - [User Testing](/manya-k/DECO3801---Data-Busters/wiki/user-testing) - User Testing
 - [Accessibility Toolbar](/manya-k/DECO3801---Data-Busters/wiki/Global-Toolbar) - Global Settings as Toolbar
