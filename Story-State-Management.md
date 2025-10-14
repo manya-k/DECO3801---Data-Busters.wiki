@@ -4,7 +4,7 @@ The story state is a **compressed historical record system** that tracks key eve
 * Avoid repetitive or contradictory plotlines
 * Create a truly evolving and continuous storytelling experience
 
-## Core Components:
+## 1. Core Components:
 ```
 {
     "history": [
@@ -15,12 +15,12 @@ The story state is a **compressed historical record system** that tracks key eve
 }
 ```
 
-## Key Functions:
+## 2. Key Functions:
 * **create_story_state()**: Creates the initial story state for the first round (year 2035).
 * **update_story_state()**: Updates the story state each round, maintaining a history of the most recent 50 rounds.
 * **Automatic Compression**: When exceeding 50 rounds, the oldest records are automatically removed to maintain performance.
 
-## Database Integration:
+## 3. Database Integration:
 * Storage Location: Turn.story_state (JSONField)
 * Update Timing: Each time a new question or scenario is generated
 * Usage Scenarios:
@@ -42,7 +42,7 @@ updated_state = update_story_state(
 )
 ```
 
-## Benefits:
+## 4. Benefits:
 * Narrative Coherence: Each new question takes into account the story’s past developments.
 * Repetition Avoidance: Prevents the recurrence of identical themes or solutions.
 * Progressive Complexity: Introduces increasingly complex challenges as the story advances.
