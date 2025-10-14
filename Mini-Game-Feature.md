@@ -128,3 +128,53 @@ The same frontend game (`MiniGame.jsx`) doubles as a **multiplayer tie-breaker**
    ```
 6. Backend’s resolve_tiebreak_winner() compares all scores.
 7. Highest scorer wins; their option continues the story.
+
+
+## 8. CSS & Flip Animation System (`MemoryMiniGame.css`)
+
+The mini-game’s interactive card flip effect is handled entirely in **CSS** using 3D transforms and smooth transitions.
+
+---
+
+### Core Structure
+
+Each card consists of:
+
+```jsx
+<div class="card">
+  <div class="card-inner">
+    <div class="card-front">?</div>
+    <div class="card-back">🍎</div>
+  </div>
+</div>
+```
+
+### 🧩 Key Styles
+
+| Selector | Purpose |
+|-----------|----------|
+| `.card-inner` | Wraps the two faces of the card and handles the flip rotation. |
+| `.card.flipped .card-inner` | Rotates 180° on the Y-axis to reveal the back. |
+| `.card-front` | Hidden face shown before flipping (displays "?"). |
+| `.card-back` | Visible face after flipping, containing the emoji. |
+| `.emoji-grid` | Responsive 4×4 grid layout centered on screen. |
+
+---
+
+### 🎬 Animation Details
+
+```css
+.card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  backface-visibility: hidden;
+}
+```
