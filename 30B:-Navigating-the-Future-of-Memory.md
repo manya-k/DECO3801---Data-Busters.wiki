@@ -1,5 +1,3 @@
-# 30B: Navigating the Future of Memory
-
 An **offline, multiplayer, interactive story game** exploring the boundaries of **memory**, **technology**, and **ethics** through immersive storytelling.  
 
 Built for education and speculative exploration, the game blends **neuroscience research**, **ethical dilemmas**, and **year-by-year branching narratives** to imagine how memory technologies could shape our future.
@@ -35,5 +33,5 @@ Built for education and speculative exploration, the game blends **neuroscience 
 ---
 
 ## Project Status
-- **Current Phase:** Prototype development  
-- **Next Milestone:** Playable MVP with core narrative loop & multiplayer support  
+- **Current Phase:** MVP Completed
+- **Next Milestone:** Bug Fixes and incorporate changes based on user testing
