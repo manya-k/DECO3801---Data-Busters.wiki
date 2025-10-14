@@ -23,8 +23,9 @@
 - Couldn't follow the story very well as it was too long
 
 # 5. Did you have any issues with the UI or UX?
-- Good UI, UX
+- Font, animations, etc looked very cool.
+- UX could have been good but everything took too long to load once the game actually started
+
 # 6. Do you have anything else you’d like to add?
-- Option to mute just the narrator would be nice
-- Narrator was a bit slow
-- Option to speed up or slow down narrator would be nice
+- Didn't care much for the narrator. I can read the text myself. Also I didn't like the voice very much
+- Music was cool
