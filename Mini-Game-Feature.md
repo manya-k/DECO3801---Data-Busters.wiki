@@ -161,7 +161,7 @@ Each card consists of:
 
 ---
 
-### 🎬 Animation Details
+### Animation Details
 
 ```css
 .card-inner {
@@ -178,3 +178,52 @@ Each card consists of:
   backface-visibility: hidden;
 }
 ```
+
+
+- The `.flipped` class is toggled dynamically via **React** on click.  
+- CSS transitions create a **smooth 3D flip** with glowing effects.  
+- `backface-visibility` ensures the front face disappears during rotation.  
+- Responsive media queries adjust grid and font sizes for smaller screens.  
+
+---
+
+### Visual Style
+
+- **Neon-glow borders and shadows** create a cyber aesthetic.  
+- **Orbitron font** gives a futuristic, digital tone.  
+- **Semi-transparent backgrounds** maintain immersion with the main app.  
+- **Adaptive hover effects** provide feedback without breaking flip logic.  
+
+---
+
+## 9. UI & UX Highlights
+
+- Immersive feedback: glowing highlights on hover.  
+- Smooth flipping: hardware-accelerated 3D transforms.  
+- Mobile-ready: auto-adjusting grid and font sizes.  
+- Unified theme: consistent style with the core gameplay UI.  
+
+---
+
+## 10. Future Enhancements
+
+| Feature | Description |
+|----------|--------------|
+| Persistent leaderboard | Store scores in a database for long-term ranking. |
+| Dynamic difficulty | Vary card count or grid size based on level. |
+| Timed scoring | Use countdowns for speed-based scoring. |
+| Visual themes | Sci-fi, fantasy, and seasonal emoji sets. |
+| Team play | Two-player cooperative mode. |
+
+---
+
+## 11. Summary
+
+| Aspect | Description |
+|---------|--------------|
+| **Backend** | Stateless score handler (`minigame.py`). |
+| **Frontend** | Three React components + CSS animation system. |
+| **Integration** | Reusable in both single and multiplayer contexts. |
+| **Design** | Neon, responsive, and animation-driven UI. |
+
+---
