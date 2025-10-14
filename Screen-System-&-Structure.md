@@ -143,6 +143,18 @@ Color palettes, fonts, and glow effects are unified for visual consistency.</p>
 <p><strong>Buttons, toolbar, screens:</strong> all share color and spacing tokens for uniform design.</p>
 </li>
 </ul>
+
+
+### 4.1 Background Image & Figma Template
+
+* **Background Source:**
+  [Freepik – Minimalist Wave Line Background](https://www.freepik.com/free-vector/background-line-wave-design-minimalist_36611238.htm#fromView=search&page=2&position=5&uuid=80fd7456-a635-4d92-905a-df5b7a17091a&query=abstract+dynamic+wireframe)
+
+* **Figma Prototype Template:**
+  [DECO3801 DataBusters Wireframes](https://www.figma.com/proto/UbDXWcFIglT5tBWpP0RUJr/DECO3801-DataBusters-Wireframes?node-id=30-295&p=f&t=eLNuYNTnXHke6G9X-0&scaling=min-zoom&content-scaling=fixed&page-id=30%3A295&starting-point-node-id=30%3A688)
+
+
+
 <hr>
 <h2>5. Audio and Idle System</h2>
 <h3>Audio</h3>
