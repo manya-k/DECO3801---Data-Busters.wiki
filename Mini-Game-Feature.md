@@ -78,7 +78,7 @@ If onFinish is defined → multiplayer tie-break mode.
 Otherwise → navigates to /mini-game/result for single-player flow.
 
 
-###Step 3 – Results Screen (MiniGameResult.jsx)
+### Step 3 – Results Screen (MiniGameResult.jsx)
 Reads { playerName, score } from router state.
 Submits the score via:
 
@@ -87,3 +87,44 @@ Submits the score via:
    ```
 Displays submission feedback (“Submitted!” or error message).
 Returns player to the main menu.
+
+
+## 5. API Endpoints (Single Player)
+
+| Endpoint | Method | Description | Frontend Function |
+|-----------|---------|-------------|-------------------|
+| `/mini-game/submit_score` | **POST** | Submit memory game score | `submitMemoryScore()` |
+| `/mini-game/scores` | **GET** | Retrieve all recorded scores | `getMemoryScores()` |
+
+---
+
+## 6. Scoring System
+
+| Metric | Description |
+|---------|-------------|
+| **Base Score** | 100 points (perfect completion) |
+| **Penalty** | -2 points per move |
+| **Minimum** | 0 points |
+
+**Example:**
+
+If a player takes 20 moves →  
+`100 - 20 * 2 = 60`
+
+---
+
+## 7. Multiplayer Tie-Break Integration
+
+The same frontend game (`MiniGame.jsx`) doubles as a **multiplayer tie-breaker** when called from `GamePlayMulti.jsx`.
+
+### Flow
+1. `VotingSession.compute_final_vote()` detects a tie.  
+2. Backend sets `tie_mode = true`.  
+3. Frontend switches to `screen = "mini-game-tiebreak"`.  
+4. Each tied player completes the memory mini-game.  
+5. On completion:
+   ```js
+   submitTiebreakScore(playerName, roomCode, turnId, score);
+   ```
+6. Backend’s resolve_tiebreak_winner() compares all scores.
+7. Highest scorer wins; their option continues the story.
