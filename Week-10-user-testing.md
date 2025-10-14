@@ -37,3 +37,23 @@ For each interview:
 - [Interview 1](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-1)
 - [Interview 2](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-2)
 - [Interview 3](/manya-k/DECO3801---Data-Busters/wiki/Week-10-user-testing-interview-3)
+
+# User testing overall takeaways - do we meet the brief?
+
+## Narrative-driven interaction?
+
+- Scenarios were too long and users ended up skimming/skipping over them
+- Narrative took too long to generate *(though this is mostly just a hardware limitation)*
+- Question + options occasionally got repeated
+
+## Expressive art output?
+
+- Images too blurry to contribute to the experience much *(I was forced to run the project with low image resolution to get the project to work on my device)*.
+
+Multi-User Collaboration and Divergence - not tested
+
+## Minor UI/UX potential improvements
+
+- Overall, users weren't didn't really like the narration
+- Wanted a separate option to mute just the narration, or a different voice
+- Everything took to long to load
