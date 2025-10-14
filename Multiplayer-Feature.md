@@ -40,7 +40,7 @@ Each **room** maintains the following structure:
   "votes": { "Alice": "Option A", "Bob": "Pending" },
   "total_players": 2,
   "num_responses": 1
-}
+} ```
 
 ## Backend Features
 
