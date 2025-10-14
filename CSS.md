@@ -1,48 +1,3 @@
-<p>The project uses <strong><code inline="">tokens.css</code></strong> as the foundation for all visual design.<br>
-Every color, font, size, motion, and shadow is defined as a <strong>CSS variable</strong>, so changing a single token updates the entire interface.</p>
-<p>This system ensures <strong>visual consistency</strong>, <strong>easy theming</strong>, and <strong>scalable customization</strong> across all screens.</p>
-<hr>
-<h2><strong>1. Folder &amp; File Structure</strong></h2>
-<p>All styling files are located under:</p>
-<pre><code>frontend/src/styles/
-</code></pre>
-<h3><strong>Structure Overview</strong></h3>
-
-File | Purpose
--- | --
-tokens.css | Core global design tokens (colors, fonts, spacing, shadows, motion). Central reference for all other styles.
-BasePage.css | Styles for the base screen layout (background image, content container, layering).
-Button.css | Shared styles and gradients for all buttons (.btn-primary, .btn-secondary, .btn-back, .choice-btn).
-GlobalToolbar.css | Defines layout and icon colors for the top-right global toolbar (audio, theme toggle, text size).
-GamePlay.css | Screen-specific layout and animation styles for the gameplay flow (scenario/question).
-Gallery.css | Grid and animation tokens for the end-gallery / results reflection view.
-FeedbackScreen.css | Styles for the feedback input interface.
-LoadingScreen.css | Spinner animations and fun fact transitions.
-MultiPlayerLobby.css | Layout and join/host visuals for multiplayer mode.
-RoomDestroyedPopup.css | Popup dialog styling for disconnection or room error alerts.
-VotingDisplay.css | UI for multiplayer choice-voting reveal.
-
-
-<hr>
-<h2><strong>9. Quick Reference</strong></h2>
-<p>Every screen-level file imports <code inline="">tokens.css</code> first:</p>
-<pre><code class="language-css">@import url('/src/styles/tokens.css');
-</code></pre>
-<p>This ensures all design variables remain <strong>consistent</strong> and <strong>updatable in one place</strong>.</p>
-<hr>
-<p><strong>In summary:</strong><br>
-<code inline="">tokens.css</code> is the <strong>design root</strong> — every color, font, animation, and accent in the interface is powered by these tokens.<br>
-Editing one file updates the entire UI while maintaining <strong>accessibility</strong>, <strong>readability</strong>, and <strong>thematic consistency</strong>.</p>
-<hr>
-<p>Would you like me to make this version ready for <strong>Notion / GitHub Wiki markdown export</strong> (with collapsible sections and syntax-highlighted tables)?</p></body></html><!--EndFragment-->
-</body>
-</html>Here’s your cleaned, properly formatted **wiki version** — semantically structured, consistent in heading hierarchy, and Markdown-compatible for GitHub or Notion.
-(Uses proper fenced code blocks, tables, and spacing — no stray HTML.)
-
----
-
-# **Design Tokens (`tokens.css`)**
-
 The project uses **`tokens.css`** as the foundation for all visual design.
 Every color, font, size, motion, and shadow is defined as a **CSS variable**, so changing a single token updates the entire interface.
 
@@ -108,7 +63,7 @@ Tokens are defined in `:root` and referenced using `var(--token-name)`.
 }
 ```
 
-Change `--color-text` in `tokens.css` once → the entire UI updates instantly.
+Changing `--color-text` in `tokens.css` once updates the entire UI instantly.
 
 ---
 
@@ -177,7 +132,7 @@ Each major UI component has its own variable group inside `tokens.css`.
 }
 ```
 
-> **Note:** Toolbar icons use [[Lucide Icons](https://lucide.dev/icons/)](https://lucide.dev/icons/).
+> **Note:** Toolbar icons use [Lucide Icons](https://lucide.dev/icons/).
 
 ---
 
@@ -242,3 +197,10 @@ Every screen-level file imports `tokens.css` first:
 ```
 
 This ensures all design variables remain **consistent** and **updatable in one place**.
+
+---
+
+### **Summary**
+
+`tokens.css` is the **design root** — every color, font, animation, and accent in the interface is powered by these tokens.
+Editing one file updates the entire UI while maintaining **accessibility**, **readability**, and **thematic consistency**.
