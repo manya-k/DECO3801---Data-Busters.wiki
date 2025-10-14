@@ -205,19 +205,7 @@ Each card consists of:
 
 ---
 
-## 10. Future Enhancements
-
-| Feature | Description |
-|----------|--------------|
-| Persistent leaderboard | Store scores in a database for long-term ranking. |
-| Dynamic difficulty | Vary card count or grid size based on level. |
-| Timed scoring | Use countdowns for speed-based scoring. |
-| Visual themes | Sci-fi, fantasy, and seasonal emoji sets. |
-| Team play | Two-player cooperative mode. |
-
----
-
-## 11. Summary
+## 10. Summary
 
 | Aspect | Description |
 |---------|--------------|
