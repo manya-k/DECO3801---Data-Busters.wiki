@@ -1,5 +1,12 @@
 > Part B - There must also be an ethics security and privacy statement (limited to **2 pages**) specific to your product.
 
+# Local LLM, RAG and image generation
+
+The LLM, RAG system and image generation server all run locally, with no external communications made while using the project (except oder an encrypted LAN connection in multiplayer). This provides the following benefits:
+
+- No private data is ever shared with third-party software.
+- The project is immune to remote cyber-attacks as it never connects to an external network such as Wi-Fi.
+
 # External document usage rights
 
 The RAG system includes a corpus of externally-sourced documents such as research articles. All of these documents are licensed under a [Creative Commons licence](https://creativecommons.org/licenses/). Licensing information can be found in `backend/rag/cleaned_data/metadata/other_metadata.json` and `backend/rag/cleaned_data/metadata/pmc_metadata.json`.
