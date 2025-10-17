@@ -27,6 +27,8 @@ The only personal or potentially identifying data collected from the user is the
 
 # Potentially triggering topics regarding mental conditions
 
+TODO REWRITE SO THAT IT DOESN'T SOUND OFFENSIVE
+
 The RAG corpus includes research papers that mention memory-related conditions (e.g. Alzheimers, PTSD) etc. For any users who might have had personal experience with such conditions, these topics are potentially triggering, and so we advise such users to exercise caution before playing.
 
 We ensured the factual legitimacy of any research papers that mention such topics to ensure we are not mis-representing them.
