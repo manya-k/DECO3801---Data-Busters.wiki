@@ -2,7 +2,7 @@
 
 ## Overview
 
-This system generates AI images for game options using ComfyUI with the DreamShaper v7 model. Images are generated in the background and served when users make choices, with fallback strategies for timeouts.
+This system generates AI images for game options using ComfyUI with the `DreamShaper v7 model`. Images are generated in the background and served when users make choices, with fallback strategies for timeouts.
 
 ## Prerequisites
 
@@ -13,18 +13,13 @@ Download from [ComfyUI official website](https://www.comfy.org/download)
 Get DreamShaper v7 from [Civitai](https://civitai.com/models/4384?modelVersionId=109123)
 
 ### 3. Setup Model
-Place `dreamshaper_7.safetensors` in:
+Place `dreamshaper_7.safetensors` under:
 ```
 ComfyUI/models/checkpoints/dreamshaper_7.safetensors
 ```
 
 ### 4. Start ComfyUI Server
-ComfyUI must run on **port 8000** :
-
-```bash
-cd /path/to/ComfyUI
-python main.py --port 8000
-```
+ComfyUI must run on **port 8000**
 
 ## Architecture
 
@@ -39,7 +34,7 @@ LLM Description → Clean Text → ComfyUI Workflow → PNG Bytes → Media Stor
 ## ComfyUI Endpoints
 
 ### 1. Submit Render Job
-**POST** `http://127.0.0.1:8080/prompt`
+**POST** `http://127.0.0.1:8000/prompt`
 
 Submits a workflow for image generation.
 
@@ -67,7 +62,7 @@ Submits a workflow for image generation.
 ```
 
 ### 2. Check Image Status
-**GET** `http://127.0.0.1:8080/history/{prompt_id}`
+**GET** `http://127.0.0.1:8000/history/{prompt_id}`
 
 Polls for completion status.
 
@@ -100,7 +95,7 @@ Polls for completion status.
 ```
 
 ### 3. Fetch Generated Image
-**GET** `http://127.0.0.1:8080/view`
+**GET** `http://127.0.0.1:8000/view`
 
 Retrieves the PNG file.
 
@@ -111,7 +106,7 @@ Retrieves the PNG file.
 
 **Example:**
 ```
-http://127.0.0.1:8080/view?filename=ComfyUI_00001_.png&subfolder=&type=output
+http://127.0.0.1:8000/view?filename=ComfyUI_00001_.png&subfolder=&type=output
 ```
 
 **Response:** Binary PNG data
@@ -151,7 +146,7 @@ The system uses a custom workflow based on Stable Diffusion 1.5:
 "text": "[Generated world description]"
 
 # Node 7 - Negative Prompt
-"text": "text, watermark"
+"text": "text, watermark, bad anatomy"
 ```
 
 ### Prompt Processing
@@ -169,9 +164,9 @@ A glowing futuristic plaza with holographic stalls and flowing light, silhouette
 ## Strategy & Timing
 
 ### Background Generation
-When a question and 2 options are generated:
+When 2 image texts (prompts) are generated:
 1. Image generation starts **immediately** in background
-2. Generation takes ~2 minutes for 2 images
+2. Generation takes ~2 minutes for 2 images (with mac m4 chip 24 GB RAM)
 3. If user makes choice before generation completes:
    - **Ready**: Serve generated image
    - **Not ready**: Wait up to 25 seconds
@@ -197,7 +192,7 @@ backend/media/comfyui/output/session1_turn3_option_B_world.png
 
 ### Public URL Pattern
 ```
-http://127.0.0.1:9000/media/comfyui/output/session1_turn3_option_B_world.png
+http://<NETWORK_IP>:8000/media/comfyui/output/session1_turn3_option_B_world.png
 ```
 
 ## Database Models
