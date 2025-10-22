@@ -13,16 +13,16 @@ We designed the tech stack with three key priorities:
 
 ## Core Components
 
-### 1. Local LLM — Ollama + Llama 3.1 + ComfyUI (SD1.5 + LCM-LoRA)
+### 1. Local LLM — Ollama (phi3:3.8b + nomic-embed-text + qwen3:4b) + ComfyUI (dreamshaper model)
 
-`_For the Machine performance issues, consider to use Mistral-7B / Phi-3-mini（Ollama）instead of Llama 3.1 _`
+`_For the Machine performance issues, choose the light-weight models`
 
 **Purpose:** Generates the branching narrative events and dialogue in real-time. ComfyUI is used for the picture generation. 
 
 **Justification:**
 - Runs entirely on local hardware → **offline play & full data control**
-- Easy integration via **HTTP API** for Node/React back-end
-- Supports **Llama 3.1**, which offers strong performance for reasoning and creative writing
+- Easy integration through Django in the back-end
+- Supports **phi3:3.8b**, which offers strong performance for reasoning and **qwen3:4b**, which offers good creative writing.
 - Cross-platform support (**Windows, macOS, Linux**)
 
 ---
@@ -67,14 +67,15 @@ _`I think we can use Vite/Express instead of Next.js, since it works batter with
 
 ---
 
-### 5. Multiplayer – REST API
-**Purpose:** Enable turn-based multiplayer interactions and state synchronization between the client front end and server back end using RESTful endpoints.
-** Justification: **
- - Uses standard HTTP-based REST APIs to handle client–server communication for fetching and posting game data.
- - Clients poll the server periodically to update game state instead of relying on real-time socket connections.
- - Simpler to implement and maintain, with clear request–response semantics.
- - Better suited for this project since real-time updates were not required for turn-based gameplay.
- - Easier to debug, scale, and integrate with existing backend infrastructure and tools.
+### 5. Multiplayer - Socket.io
+**Purpose:** Enable real-time multiplayer interactions and state synchronization for turn-based memory gameplay.
+
+**Justification:**
+- Provides low-latency, bidirectional communication between server and clients
+- Supports rooms, making it easy to isolate each multiplayer game session
+- Built-in reconnection handling to maintain player state after disconnections
+- Scales from local testing to production without major architecture changes
+
 ---
 
 ## Justification: Why This Stack Over Others?
