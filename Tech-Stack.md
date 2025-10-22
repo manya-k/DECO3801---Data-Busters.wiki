@@ -67,15 +67,14 @@ _`I think we can use Vite/Express instead of Next.js, since it works batter with
 
 ---
 
-### 5. Multiplayer - Socket.io
-**Purpose:** Enable real-time multiplayer interactions and state synchronization for turn-based memory gameplay.
-
-**Justification:**
-- Provides low-latency, bidirectional communication between server and clients
-- Supports rooms, making it easy to isolate each multiplayer game session
-- Built-in reconnection handling to maintain player state after disconnections
-- Scales from local testing to production without major architecture changes
-
+### 5. Multiplayer – REST API
+**Purpose:** Enable turn-based multiplayer interactions and state synchronization between the client front end and server back end using RESTful endpoints.
+** Justification: **
+ - Uses standard HTTP-based REST APIs to handle client–server communication for fetching and posting game data.
+ - Clients poll the server periodically to update game state instead of relying on real-time socket connections.
+ - Simpler to implement and maintain, with clear request–response semantics.
+ - Better suited for this project since real-time updates were not required for turn-based gameplay.
+ - Easier to debug, scale, and integrate with existing backend infrastructure and tools.
 ---
 
 ## Justification: Why This Stack Over Others?
