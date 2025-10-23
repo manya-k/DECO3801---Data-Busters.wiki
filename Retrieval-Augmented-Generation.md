@@ -88,6 +88,6 @@ For each document, insert an entry to the top-level object following the below s
 
 # Notes
 
-- Vector database creation is resource- and time-intensive and will happen automatically when you first run the backend. Be warned!
+- Vector database creation is resource- and time-intensive. Be warned!
 - Before running the pipeline, ensure that the setup instructions in `README.md` are followed, including installation of the required LLM.
 - To skip RAG system setup, set `UPDATE_RAG` in `backend/rag/config.py` to `False`. However, if you do this, then the RAG service may not be available or updated while playing the game which may lead to issues.
