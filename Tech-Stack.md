@@ -27,15 +27,14 @@ We designed the tech stack with three key priorities:
 
 ---
 
-### 2. Retrieval - Augmented Generation (RAG) — Open WebUI + Node.js
+### 2. Retrieval - Augmented Generation (RAG) — FAISS, Langchain, Node.js
 **Purpose:** Grounds narrative events in **real-world neuroscience & ethics research**, not just pure fiction.  
 
 **Justification:**
-- Open-source, lightweight, and runs locally
-- Easily connects to Ollama for hybrid local inference
+
+- Easily integrates with Ollama LLMs
 - Supports **structured document ingestion** (our curated knowledge base)
-- Allows future UI expansion for interactive research exploration
-- Node.js Verify/normalize output to fixed JSON schema
+- FAISS (`faiss-cpu`) doesn't require a GPU for setup
 
 ---
 
