@@ -3,29 +3,23 @@
 **Project Title:** *Data Busters – Future of Memory*  
 **Interviewer:** Manya Khosla  
 **Organisation:** The University of Queensland  
-**Contact Information:** m.khosla@student.uq.edu.au  
-
----
+**Contact Information:** m.khosla@student.uq.edu.au 
 
 ## Purpose of the Study  
 You are invited to participate in an interview to help evaluate an experimental interactive experience exploring the advancement of neurotechnology. Your feedback will help us understand user experiences and improve the design, narrative, and usability of the system.
 
----
 
 ## What Participation Involves  
 - You will use the digital system for about **20–30 minutes**.  
 - After using the system, you will answer a set of questions about your experience (**around 10–15 minutes**).  
 - Your responses will be recorded.  
 
----
 
 ## Use of Information  
 - Your responses will be used solely for the purposes of this project.  
 - Data may be quoted or summarised in reports or presentations, but your identity will remain confidential unless you consent otherwise.  
 - Any recordings will be stored securely and only accessible to the project team.  
 - If at any point you choose to stop, all your responses will be deleted, and no information will be used in research.  
-
----
 
 ## Consent  
 Please check the boxes below and sign to confirm your consent:  
