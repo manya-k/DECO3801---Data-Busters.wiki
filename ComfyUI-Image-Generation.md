@@ -24,7 +24,8 @@ ComfyUI must run on **port 8000**
 ## Architecture
 
 ### Flow Diagram
-<img width="1098" height="844" alt="new_image_flow drawio" src="https://github.com/user-attachments/assets/ddb9c2d4-767c-444a-ac24-2a2f1d0bb1ff" />
+<img width="1098" height="844" alt="image_flow" src="https://github.com/user-attachments/assets/a1b549c5-d06a-4b33-b680-33063bd3f729" />
+
 
 ### Pipeline Overview
 ```
