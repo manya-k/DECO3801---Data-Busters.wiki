@@ -1,3 +1,5 @@
+<img width="982" height="900" alt="RAG drawio" src="https://github.com/user-attachments/assets/251b046d-1c24-4cb0-a751-0e7f32450d1a" />
+
 As per the project brief, the narrative is inspired by speculative fiction and real-world neuroscience research. The system uses retrieval-augmented generation (RAG): an LLM retrieves relevant chunks from a document corpus and uses them to create new narrative developments. The RAG pipeline is broken up into the following stages:
 
 # 1. Data Sourcing
