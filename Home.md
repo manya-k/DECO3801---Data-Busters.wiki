@@ -18,7 +18,6 @@ Built for education and speculative exploration, the game blends **neuroscience 
 - [Installation and How to Set Up](/manya-k/DECO3801---Data-Busters/wiki/Installation-And-Set-Up) - Installation & Run Guide
 - [References](/manya-k/DECO3801---Data-Busters/wiki/References) - Curated neuroscience and ethics research grounding the story.
 - [Tech Stack](/manya-k/DECO3801---Data-Busters/wiki/Tech-Stack) - Full breakdown of the tools, frameworks, and AI powering the experience.
-- [[MVP|MVP]] - What functionality we will develop for our MVP and what we will develop later
 
 ---
 
@@ -33,7 +32,3 @@ Built for education and speculative exploration, the game blends **neuroscience 
 - [Gallery Screen](/manya-k/DECO3801---Data-Busters/wiki/Gallery-Screen) - Final Output Screen
 
 ---
-
-## Project Status
-- **Current Phase:** MVP Completed
-- **Next Milestone:** Bug Fixes and incorporate changes based on user testing
